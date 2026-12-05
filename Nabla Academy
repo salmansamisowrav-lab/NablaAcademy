@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nabla Academy</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b1428;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 25px;
+            background: #111f3a;
+        }
+
+        header h1 {
+            color: #00d9ff;
+            letter-spacing: 2px;
+        }
+
+        .hero {
+            padding: 70px 20px;
+        }
+
+        .hero h2 {
+            font-size: 30px;
+        }
+
+        .hero p {
+            color: #c5d1e5;
+            line-height: 1.8;
+        }
+
+        button {
+            background: #00c8e8;
+            color: #071426;
+            border: none;
+            padding: 14px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        footer {
+            padding: 20px;
+            background: #111f3a;
+            color: #aab8cc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>NABLA ACADEMY</h1>
+        <p>চিন্তার উৎকর্ষে, জ্ঞানের বিস্তারে।</p>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to Nabla Academy</h2>
+
+        <p>
+            তোমার বিজ্ঞান শিক্ষার নির্ভরযোগ্য
+            ডিজিটাল শিক্ষাঙ্গন।
+        </p>
+
+        <button onclick="alert('Welcome to Nabla Academy!')">
+            Explore Now
+        </button>
+    </section>
+
+    <footer>
+        © 2026 Nabla Academy
+        <br>
+        All Rights Reserved.
+    </footer>
+
+</body>
+</html>
+
